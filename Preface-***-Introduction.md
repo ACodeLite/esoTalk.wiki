@@ -11,4 +11,4 @@ Continued by CodeLite
 
 ## API Reference
 
-In addition to this documentation, the full esoTalk API Reference is available online.
+In addition to this documentation, the full esoTalk API Reference is available online. 
